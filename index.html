@@ -2,7 +2,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>My Online Store</title>
+<title>Smart Shopping World</title>
+
 <style>
 body {
   font-family: Arial;
@@ -10,33 +11,51 @@ body {
   text-align: center;
   margin: 0;
 }
+
 header {
   background: #222;
   color: white;
-  padding: 25px;
+  padding: 30px;
 }
+
 .products {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 25px;
   padding: 30px;
 }
+
 .card {
   background: white;
   padding: 25px;
-  width: 200px;
+  width: 220px;
   border-radius: 15px;
+  box-shadow: 0 3px 10px #ccc;
 }
+
+.product-image {
+  font-size: 65px;
+  margin: 15px;
+}
+
 button {
   background: #222;
   color: white;
-  padding: 12px;
+  padding: 12px 20px;
   border: none;
   border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 15px;
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -45,18 +64,19 @@ button {
 </header>
 
 <div class="products">
+
 <div class="card">
-<h2>📚 Book</h2>
+<div class="product-image">📚</div>
+<h2>Book</h2>
 <p>Price: Rs. 500</p>
 <a href="https://www.google.com" target="_blank">
-<a href="https://www.google.com" target="_blank">
 <button>View Product</button>
-</a>
 </a>
 </div>
 
 <div class="card">
-<h2>🎧 Headphones</h2>
+<div class="product-image">🎧</div>
+<h2>Headphones</h2>
 <p>Price: Rs. 1500</p>
 <a href="https://www.google.com" target="_blank">
 <button>View Product</button>
@@ -64,17 +84,19 @@ button {
 </div>
 
 <div class="card">
-<h2>⌚ Watch</h2>
+<div class="product-image">⌚</div>
+<h2>Watch</h2>
 <p>Price: Rs. 2000</p>
-
-<a href="https://www.google.com" target="_blank">
-<a href="https://www.google.com" target="_blank">
 <a href="https://www.google.com" target="_blank">
 <button>View Product</button>
 </a>
-</a>
 </div>
+
 </div>
+
+<footer>
+<p>© 2026 Smart Shopping World</p>
+</footer>
 
 </body>
 </html>
